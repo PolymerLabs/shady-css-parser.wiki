@@ -1,12 +1,3 @@
-@justinfagnani @samccone and anyone else whom it may concern:
-
-In the interest of allowing practicality to guide our principles, I would like
-to lay out some basic goals of this project (to make sure we all agree what the
-goals are) and then follow with the results of some experimentation with existing
-alternatives. From there, I am hopeful that we can continue to discuss the
-problem and potential solutions without resorting to hyperbole and/or
-speculation.
-
 ## Proposed goals of this project
 
  -  **Potential to be used in conjunction with Polymer or Polymer Designer.**
